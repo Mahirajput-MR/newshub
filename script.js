@@ -1,4 +1,4 @@
-const apiKey = "b7be61b96cd9474f8da6d0564b4f9916"; 
+const apiKey = "f4cdb97b1b0ad4d679878554c5266873"; 
 const newsContainer = document.getElementById("newsContainer");
 const searchBtn = document.getElementById("searchBtn");
 const topicInput = document.getElementById("topicInput");
@@ -14,7 +14,7 @@ searchBtn.addEventListener("click", () => {
 });
 
 function fetchNews(topic) {
-  fetch(`https://newsapi.org/v2/everything?q=${topic}&apiKey=${apiKey}`)
+  fetch("https://gnews.io/api/v4/top-headlines?country=in&apikey=f4cdb97b1b0ad4d679878554c5266873")
     .then(response => response.json())
     .then(data => {
       newsContainer.innerHTML = "";
@@ -34,3 +34,4 @@ function fetchNews(topic) {
     })
     .catch(error => console.error("Error fetching news:", error));
 }
+
